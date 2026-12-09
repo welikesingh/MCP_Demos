@@ -1,0 +1,4 @@
+fastapi==0.166.0
+uvicorn==0.56.0
+requests==2.34.2
+fastmcp==4.2.7
