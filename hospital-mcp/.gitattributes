@@ -1,3 +1,0 @@
-# Shell scripts and the EC2 boot template must keep Linux line endings.
-*.sh    text eol=lf
-*.tftpl text eol=lf
